@@ -10,6 +10,6 @@ import java.util.Scanner;
             int lastDigit = number % 10;
             int sum = firstDigit + lastDigit;
 
-            System.out.printf("The sum of the first and ljavaast digits is: %d%n", sum);
+            System.out.printf("The sum of the first and last digits is: %d%n", sum);
         }
     }

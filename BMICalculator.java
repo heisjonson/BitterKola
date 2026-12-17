@@ -31,7 +31,7 @@ import java.util.Scanner;
             if(bmi < 18.5){
                 System.out.println("You are underweight.");
             } else if(bmi >= 18.5 && bmi < 24.9){
-                System.out.println("You have a normal weight.");
+                System.out.println("You have a normal weight.");x
             } else if(bmi >= 25 && bmi < 29.9){
                 System.out.println("You are overweight.");
             } else {
